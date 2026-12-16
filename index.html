@@ -326,6 +326,98 @@
         </a>
       </article>
 
+      <!-- بطاقة عرض FOREVER -->
+      <article class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 flex flex-col overflow-hidden hover:border-emerald-300 transition-all duration-300">
+        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-l from-emerald-500 to-emerald-400"></div>
+        <div class="text-center pb-5 mb-6 border-b border-dashed border-slate-200">
+          <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
+            <i class="fa-solid fa-bolt text-amber-500"></i>
+            <span>جديد</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 flex items-center justify-center gap-2.5">
+            <i class="fa-solid fa-infinity text-emerald-500 text-2xl"></i>
+            <span>عرض FOREVER</span>
+          </h2>
+          <p class="text-sm text-slate-500 mt-1">اختر المدة المناسبة لاشتراكك</p>
+        </div>
+        <div class="flex-1 flex flex-col gap-3 mb-7 justify-center" role="radiogroup" aria-label="مدد اشتراك FOREVER">
+          <button
+            type="button"
+            onclick="selectPlan('forever', '12 شهر', '175 درهم', this)"
+            class="plan-option selected w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
+          >
+            <span class="flex items-center gap-3">
+              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
+              <span class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
+                <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
+                  <i class="fa-regular fa-calendar text-emerald-500"></i>
+                  12 شهر
+                </span>
+                <span class="inline-block w-fit text-[11px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-md">اشتراك سنوي</span>
+              </span>
+            </span>
+            <span class="text-lg sm:text-xl font-black text-emerald-700">175 درهم</span>
+          </button>
+        </div>
+        <a
+          id="btn-forever"
+          href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20FOREVER%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20175%20%D8%AF%D8%B1%D9%87%D9%85%29"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="اطلب عرض FOREVER عبر واتساب"
+          class="w-full flex items-center justify-center gap-2.5 bg-[#25d366] hover:bg-[#1ebe5d] active:scale-[0.98] text-white font-extrabold text-base sm:text-lg py-4 px-5 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all duration-200"
+        >
+          <i class="fa-brands fa-whatsapp text-2xl"></i>
+          <span id="label-forever">اطلب FOREVER (12 شهر) عبر واتساب</span>
+        </a>
+      </article>
+
+      <!-- بطاقة عرض FUNCAM -->
+      <article class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 flex flex-col overflow-hidden hover:border-violet-300 transition-all duration-300">
+        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-l from-violet-500 to-violet-400"></div>
+        <div class="text-center pb-5 mb-6 border-b border-dashed border-slate-200">
+          <div class="inline-flex items-center gap-2 bg-violet-50 text-violet-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
+            <i class="fa-solid fa-bolt text-amber-500"></i>
+            <span>جديد</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 flex items-center justify-center gap-2.5">
+            <i class="fa-solid fa-satellite-dish text-violet-500 text-2xl"></i>
+            <span>عرض FUNCAM</span>
+          </h2>
+          <p class="text-sm text-slate-500 mt-1">اختر المدة المناسبة لاشتراكك</p>
+        </div>
+        <div class="flex-1 flex flex-col gap-3 mb-7 justify-center" role="radiogroup" aria-label="مدد اشتراك FUNCAM">
+          <button
+            type="button"
+            onclick="selectPlan('funcam', '12 شهر', '105 درهم', this)"
+            class="plan-option selected w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
+          >
+            <span class="flex items-center gap-3">
+              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
+              <span class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
+                <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
+                  <i class="fa-regular fa-calendar text-violet-500"></i>
+                  12 شهر
+                </span>
+                <span class="inline-block w-fit text-[11px] font-bold bg-violet-100 text-violet-700 px-2 py-0.5 rounded-md">اشتراك سنوي</span>
+              </span>
+            </span>
+            <span class="text-lg sm:text-xl font-black text-violet-700">105 درهم</span>
+          </button>
+        </div>
+        <a
+          id="btn-funcam"
+          href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20FUNCAM%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20105%20%D8%AF%D8%B1%D9%87%D9%85%29"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="اطلب عرض FUNCAM عبر واتساب"
+          class="w-full flex items-center justify-center gap-2.5 bg-[#25d366] hover:bg-[#1ebe5d] active:scale-[0.98] text-white font-extrabold text-base sm:text-lg py-4 px-5 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all duration-200"
+        >
+          <i class="fa-brands fa-whatsapp text-2xl"></i>
+          <span id="label-funcam">اطلب FUNCAM (12 شهر) عبر واتساب</span>
+        </a>
+      </article>
+
     </section>
 
     <!-- مميزات الخدمة السريعة -->
@@ -382,7 +474,8 @@
       element.classList.add('selected');
 
       // تحديث نص ورابط زر واتساب الخاص بالعرض
-      const offerName = offerKey === 'vip1' ? 'VIP1' : 'VIP2';
+      const offerNames = { vip1: 'VIP1', vip2: 'VIP2', forever: 'FOREVER', funcam: 'FUNCAM' };
+      const offerName = offerNames[offerKey] || offerKey.toUpperCase();
       const btn = document.getElementById(`btn-${offerKey}`);
       const label = document.getElementById(`label-${offerKey}`);
 
