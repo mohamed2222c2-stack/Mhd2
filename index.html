@@ -1,487 +1,156 @@
-
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0f172a">
-  <meta name="description" content="اكتشف عروض اشتراكات فضاء السات بأسعار مناسبة وجودة عالية مع تفعيل فوري ودعم فني متواصل.">
-  <title>فضاء السات — أفضل عروض اشتراكات الستلايت وVIP</title>
-
-  <!-- الخطوط والأيقونات -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Tajawal', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              dark: '#0f172a',
-              slate: '#1e293b',
-              blue: '#2563eb',
-              gold: '#f59e0b',
-              whatsapp: '#25d366',
-              whatsappDark: '#128c7e'
-            }
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    /* تحسينات مخصصة للخطوط والحركات الناعمة */
-    body {
-      font-family: 'Tajawal', sans-serif;
-      background-color: #f8fafc;
-      background-image: radial-gradient(ellipse at 50% 0%, rgba(219, 234, 254, 0.65), transparent 45%);
-    }
-
-    .hero-curve {
-      clip-path: ellipse(155% 100% at 50% 0%);
-    }
-
-    @media (max-width: 640px) {
-      .hero-curve {
-        clip-path: ellipse(190% 100% at 50% 0%);
-      }
-    }
-
-    /* تأثير التحديد التفاعلي للباقات */
-    .plan-option {
-      transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
-    }
-
-    .plan-option.selected {
-      background-color: #eff6ff;
-      border-color: #2563eb;
-      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.12);
-    }
-
-    .plan-option.selected .radio-circle {
-      border-color: #2563eb;
-      background-color: #2563eb;
-    }
-
-    .plan-option.selected .radio-circle::after {
-      content: '';
-      width: 6px;
-      height: 6px;
-      background: white;
-      border-radius: 50%;
-    }
-
-    .plan-option-vip2.selected {
-      background-color: #fffbeb;
-      border-color: #f59e0b;
-      box-shadow: 0 4px 12px rgba(245, 158, 11, 0.14);
-    }
-
-    .plan-option-vip2.selected .radio-circle {
-      border-color: #d97706;
-      background-color: #d97706;
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0a0a0a">
+<meta name="description" content="اكتشف عروض اشتراكات فضاء السات بأسعار مناسبة وجودة عالية مع تفعيل فوري ودعم فني متواصل.">
+<title>فضاء السات — أفضل عروض اشتراكات الستلايت وVIP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Tajawal',sans-serif;background:#070707;color:#fff;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background:radial-gradient(ellipse at 85% 0%,rgba(220,38,38,.28),transparent 45%),radial-gradient(ellipse at 10% 30%,rgba(220,38,38,.14),transparent 40%);pointer-events:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px;position:relative}
+header{display:flex;align-items:center;justify-content:space-between;padding:20px 0}
+.logo{display:flex;align-items:center;gap:12px;font-size:30px;font-weight:900}
+.logo .dish{width:52px;height:52px;border:2px solid #dc2626;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#fff;background:radial-gradient(circle at 35% 35%,#7f1d1d,#0a0a0a)}
+.logo span{color:#ef4444}
+.logo small{display:block;font-size:10px;letter-spacing:4px;color:#a3a3a3;font-weight:700}
+.live{background:#dc2626;color:#fff;font-weight:800;padding:5px 14px;border-radius:8px;font-size:14px}
+.hero{display:grid;grid-template-columns:1fr;gap:26px;align-items:center;padding:18px 0 34px}
+@media(min-width:820px){.hero{grid-template-columns:1fr 1.1fr}}
+.hero h1{font-size:clamp(38px,7vw,64px);line-height:1.15;font-weight:900}
+.hero h1 .red{color:#ef4444}
+.hero p{color:#d4d4d4;font-size:19px;margin:16px 0 24px}
+.hero-btns{display:flex;flex-wrap:wrap;gap:14px}
+.btn-red,.btn-green{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;border-radius:14px;font-size:20px;font-weight:900;text-decoration:none;color:#fff;transform:skewX(-6deg)}
+.btn-red{background:linear-gradient(135deg,#ef4444,#b91c1c);box-shadow:0 12px 30px rgba(220,38,38,.4)}
+.btn-green{background:linear-gradient(135deg,#22c55e,#15803d);box-shadow:0 12px 30px rgba(34,197,94,.35)}
+.btn-red span,.btn-green span{transform:skewX(6deg)}
+.feats{display:flex;gap:22px;flex-wrap:wrap;margin-top:26px;color:#e5e5e5;font-weight:700}
+.feats i{color:#ef4444;margin-left:6px}
+.tv{border:3px solid rgba(220,38,38,.55);border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(220,38,38,.3);transform:perspective(900px) rotateY(4deg)}
+.tv img{width:100%;display:block;aspect-ratio:16/10;object-fit:cover}
+.group{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;background:linear-gradient(135deg,rgba(220,38,38,.18),rgba(255,255,255,.04));border:1.5px solid rgba(220,38,38,.5);border-radius:20px;padding:22px 26px;margin:6px 0 40px}
+.group h3{font-size:24px;font-weight:900}
+.group p{color:#d4d4d4;margin-top:4px}
+.group a{display:inline-flex;align-items:center;gap:10px;background:#25d366;color:#fff;text-decoration:none;font-weight:900;font-size:18px;padding:14px 28px;border-radius:14px;box-shadow:0 10px 26px rgba(37,211,102,.35)}
+.sec-title{text-align:center;margin-bottom:28px}
+.sec-title h2{font-size:clamp(30px,5vw,44px);font-weight:900}
+.sec-title h2 span{color:#ef4444}
+.sec-title p{color:#a3a3a3;margin-top:6px}
+.grid{display:grid;grid-template-columns:1fr;gap:22px;padding-bottom:44px}
+@media(min-width:720px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:linear-gradient(180deg,#171717,#0d0d0d);border:1.5px solid rgba(220,38,38,.45);border-radius:22px;padding:28px 24px;text-align:center;box-shadow:0 18px 40px rgba(0,0,0,.55)}
+.card-icon{width:74px;height:74px;margin:0 auto 8px;border-radius:50%;background:radial-gradient(circle,rgba(220,38,38,.45),transparent 70%);display:flex;align-items:center;justify-content:center;font-size:34px;color:#ef4444}
+.card h2{font-size:34px;font-weight:900;letter-spacing:1px;margin-bottom:20px}
+.plans{display:flex;flex-direction:column;gap:12px;margin-bottom:20px}
+.plan-option{display:flex;align-items:center;gap:10px;width:100%;background:#1c1c1c;border:1.5px solid #2e2e2e;color:#fff;border-radius:14px;padding:15px 18px;font-family:inherit;font-size:18px;font-weight:700;cursor:pointer;text-align:right}
+.plan-option .dots{flex:1;border-bottom:2px dotted #404040}
+.plan-option strong{color:#ef4444;font-size:22px;font-weight:900}
+.plan-option.selected{border-color:#dc2626;background:rgba(220,38,38,.12)}
+.order{display:flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,#ef4444,#b91c1c);color:#fff;text-decoration:none;font-size:20px;font-weight:900;padding:16px;border-radius:14px;box-shadow:0 12px 28px rgba(220,38,38,.35)}
+footer{text-align:center;padding:30px 18px 40px;color:#a3a3a3;border-top:1px solid #262626;position:relative}
+footer .site{font-size:24px;font-weight:900;color:#fff}
+footer .site span{color:#ef4444}
+</style>
 </head>
-
-<body class="min-h-screen flex flex-col text-slate-800 antialiased selection:bg-blue-600 selection:text-white">
-
-  <!-- رأس الصفحة (Header) -->
-  <header class="relative bg-gradient-to-br from-slate-950 via-slate-900 to-blue-700 text-white pt-14 pb-24 px-5 text-center hero-curve shadow-xl">
-    <!-- خلفية زخرفية خفيفة -->
-    <div class="absolute inset-0 overflow-hidden pointer-events-none opacity-20">
-      <div class="absolute -top-24 -right-24 w-72 h-72 rounded-full bg-blue-500 blur-3xl"></div>
-      <div class="absolute top-12 -left-24 w-64 h-64 rounded-full bg-amber-400 blur-3xl"></div>
-    </div>
-
-    <div class="relative z-10 max-w-3xl mx-auto">
-      <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-white/15 px-4 py-1.5 rounded-full text-blue-200 text-sm font-bold mb-5 shadow-sm">
-        <i class="fa-solid fa-satellite-dish text-amber-400"></i>
-        <span>ثبات عالي • تفعيل فوري • دعم متواصل</span>
-      </div>
-
-      <h1 class="text-4xl sm:text-5xl font-black tracking-tight mb-3 drop-shadow-sm">
-        فضاء السات
-      </h1>
-      <p class="text-lg sm:text-xl text-blue-100 font-medium max-w-xl mx-auto leading-relaxed">
-        أفضل عروض الاشتراكات بأثمنة مناسبة وجودة عالية تناسب جميع الأجهزة
-      </p>
-    </div>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo"><div class="dish"><i class="fa-solid fa-satellite-dish"></i></div><div>فضاء <span>السات</span><small>SATELLITE TV STORE</small></div></div>
+    <div class="live">● مباشر LIVE</div>
   </header>
 
-  <!-- المحتوى الرئيسي -->
-  <main class="relative z-10 flex-1 w-full max-w-5xl mx-auto px-4 sm:px-6 -mt-12 mb-14">
-
-    <!-- شريط مجتمع واتساب -->
-    <aside aria-label="مجموعة واتساب" class="bg-white border border-slate-200/80 rounded-2xl p-5 sm:px-7 sm:py-5 shadow-lg shadow-slate-900/5 mb-9 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-right">
-      <div class="flex flex-col sm:flex-row items-center gap-4">
-        <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center text-2xl shrink-0 border border-emerald-100">
-          <i class="fa-brands fa-whatsapp"></i>
-        </div>
-        <div>
-          <h2 class="text-lg sm:text-xl font-extrabold text-slate-900">مجتمع فضاء السات على واتساب</h2>
-          <p class="text-sm sm:text-base text-slate-500">انضم إلينا لمتابعة التحديثات والعروض الحصرية أولاً بأول</p>
-        </div>
+  <section class="hero">
+    <div>
+      <h1>عيش المباراة<br>بحال إلا راك<br><span class="red">في الملعب</span></h1>
+      <p>بث مباشر بجودة عالية وثبات ممتاز، مع تفعيل فوري ودعم متواصل.</p>
+      <div class="hero-btns">
+        <a class="btn-red" href="#plans"><span>اشترك دابا</span></a>
+        <a class="btn-green" href="https://wa.me/212712250019" target="_blank" rel="noopener"><span><i class="fa-brands fa-whatsapp"></i> واتساب 0712250019</span></a>
       </div>
-
-      <a
-        href="https://chat.whatsapp.com/LUMQPsx6JRc5Kz9fv0qRCn"
-        target="_blank"
-        rel="noopener noreferrer"
-        aria-label="انضم إلى مجموعة فضاء السات على واتساب"
-        class="w-full sm:w-auto inline-flex items-center justify-center gap-2.5 bg-[#128c7e] hover:bg-[#0d6e63] active:scale-[0.98] text-white font-bold px-6 py-3 rounded-xl shadow-md shadow-emerald-700/20 transition-all duration-200 shrink-0"
-      >
-        <i class="fa-brands fa-whatsapp text-lg"></i>
-        <span>انضم للمجموعة الآن</span>
-      </a>
-    </aside>
-
-    <!-- تلميح تفاعلي للمستخدم -->
-    <div class="flex items-center justify-center gap-2 text-sm text-slate-500 mb-6 font-medium">
-      <i class="fa-solid fa-hand-pointer text-blue-600"></i>
-      <span>اضغط على المدة المناسبة لاختيارها ثم أرسل طلبك مباشرة عبر واتساب</span>
+      <div class="feats">
+        <span><i class="fa-solid fa-headset"></i>دعم متواصل</span>
+        <span><i class="fa-solid fa-bolt"></i>ثبات ممتاز</span>
+        <span><i class="fa-solid fa-shield-halved"></i>جودة عالية 4K</span>
+      </div>
     </div>
+    <div class="tv"><img src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=1200&q=80" alt="مباراة كرة قدم مباشرة"></div>
+  </section>
 
-    <!-- شبكة العروض -->
-    <section aria-label="عروض الاشتراكات" class="grid grid-cols-1 md:grid-cols-2 gap-7 lg:gap-8">
+  <aside class="group" aria-label="مجموعة واتساب">
+    <div>
+      <h3><i class="fa-brands fa-whatsapp" style="color:#25d366"></i> مجموعة فضاء السات على واتساب</h3>
+      <p>انضم للمجموعة باش توصلك آخر العروض والأخبار أول بأول.</p>
+    </div>
+    <a href="https://chat.whatsapp.com/LUMQPsx6JRc5Kz9fv0qRCn" target="_blank" rel="noopener" aria-label="انضم إلى مجموعة فضاء السات على واتساب"><i class="fa-brands fa-whatsapp"></i> انضم للمجموعة الآن</a>
+  </aside>
 
-      <!-- بطاقة عرض VIP1 -->
-      <article class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 flex flex-col overflow-hidden hover:border-blue-300 transition-all duration-300">
-        <!-- الشريط العلوي للبطاقة -->
-        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-l from-blue-600 to-sky-400"></div>
+  <div class="sec-title" id="plans">
+    <h2>باقات <span>الاشتراك</span></h2>
+    <p>اختر الباقة المناسبة لك واضغط على المدة ثم اشترك عبر واتساب</p>
+  </div>
 
-        <!-- رأس البطاقة -->
-        <div class="text-center pb-5 mb-6 border-b border-dashed border-slate-200">
-          <div class="inline-flex items-center gap-2 bg-blue-50 text-blue-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
-            <i class="fa-solid fa-fire text-amber-500"></i>
-            <span>الأكثر طلباً</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-blue-600 flex items-center justify-center gap-2.5">
-            <i class="fa-solid fa-crown text-amber-500 text-2xl"></i>
-            <span>عرض VIP1</span>
-          </h2>
-          <p class="text-sm text-slate-500 mt-1">اختر المدة المناسبة لاشتراكك</p>
-        </div>
+  <section class="grid" aria-label="عروض الاشتراكات">
+<article class="card">
+      <div class="card-icon"><i class="fa-solid fa-crown"></i></div>
+      <h2>VIP1</h2>
+      <div class="plans"><button type="button" onclick="selectPlan('vip1','3 أشهر','165 درهم',this)" class="plan-option"><span>3 أشهر</span><span class="dots"></span><strong>165 درهم</strong></button>
+<button type="button" onclick="selectPlan('vip1','6 أشهر','265 درهم',this)" class="plan-option"><span>6 أشهر</span><span class="dots"></span><strong>265 درهم</strong></button>
+<button type="button" onclick="selectPlan('vip1','12 شهر','465 درهم',this)" class="plan-option selected"><span>12 شهر</span><span class="dots"></span><strong>465 درهم</strong></button>
+</div>
+      <a id="btn-vip1" class="order" href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20VIP1%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20465%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener"><span id="label-vip1">اشترك الآن (12 شهر)</span> <i class="fa-solid fa-chevron-left"></i></a>
+    </article>
+<article class="card">
+      <div class="card-icon"><i class="fa-solid fa-crown"></i></div>
+      <h2>VIP2</h2>
+      <div class="plans"><button type="button" onclick="selectPlan('vip2','شهر واحد','85 درهم',this)" class="plan-option"><span>شهر واحد</span><span class="dots"></span><strong>85 درهم</strong></button>
+<button type="button" onclick="selectPlan('vip2','3 أشهر','185 درهم',this)" class="plan-option"><span>3 أشهر</span><span class="dots"></span><strong>185 درهم</strong></button>
+<button type="button" onclick="selectPlan('vip2','12 شهر','520 درهم',this)" class="plan-option selected"><span>12 شهر</span><span class="dots"></span><strong>520 درهم</strong></button>
+</div>
+      <a id="btn-vip2" class="order" href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20VIP2%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20520%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener"><span id="label-vip2">اشترك الآن (12 شهر)</span> <i class="fa-solid fa-chevron-left"></i></a>
+    </article>
+<article class="card">
+      <div class="card-icon"><i class="fa-solid fa-infinity"></i></div>
+      <h2>FOREVER</h2>
+      <div class="plans"><button type="button" onclick="selectPlan('forever','12 شهر','175 درهم',this)" class="plan-option selected"><span>12 شهر</span><span class="dots"></span><strong>175 درهم</strong></button>
+</div>
+      <a id="btn-forever" class="order" href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20FOREVER%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20175%20%D8%AF%D8%B1%D9%87%D9%85%29" target="_blank" rel="noopener"><span id="label-forever">اشترك الآن (12 شهر)</span> <i class="fa-solid fa-chevron-left"></i></a>
+    </article>
+<article class="card">
+      <div class="card-icon"><i class="fa-solid fa-video"></i></div>
+      <h2>FUNCAM</h2>
+      <div class="plans"><button type="button" onclick="selectPlan('funcam','12 شهر','105 دراهم',this)" class="plan-option selected"><span>12 شهر</span><span class="dots"></span><strong>105 دراهم</strong></button>
+</div>
+      <a id="btn-funcam" class="order" href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20FUNCAM%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20105%20%D8%AF%D8%B1%D8%A7%D9%87%D9%85%29" target="_blank" rel="noopener"><span id="label-funcam">اشترك الآن (12 شهر)</span> <i class="fa-solid fa-chevron-left"></i></a>
+    </article>
+  </section>
+</div>
 
-        <!-- قائمة الأسعار التفاعلية لـ VIP1 -->
-        <div class="flex-1 flex flex-col gap-3 mb-7" role="radiogroup" aria-label="مدد اشتراك VIP1">
-          <!-- 3 أشهر -->
-          <button
-            type="button"
-            onclick="selectPlan('vip1', '3 أشهر', '165 درهم', this)"
-            class="plan-option w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                <i class="fa-regular fa-calendar text-slate-400"></i>
-                3 أشهر
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-slate-900">165 درهم</span>
-          </button>
+<footer>
+  <div class="site">chegdani<span>.online</span></div>
+  <p>اشتراكات • ساتلايت • بجودة عالية</p>
+  <p>© 2026 فضاء السات — جميع الحقوق محفوظة</p>
+</footer>
 
-          <!-- 6 أشهر -->
-          <button
-            type="button"
-            onclick="selectPlan('vip1', '6 أشهر', '265 درهم', this)"
-            class="plan-option w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                <i class="fa-regular fa-calendar text-slate-400"></i>
-                6 أشهر
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-slate-900">265 درهم</span>
-          </button>
-
-          <!-- 12 شهر (محدد افتراضياً كأفضل قيمة) -->
-          <button
-            type="button"
-            onclick="selectPlan('vip1', '12 شهر', '465 درهم', this)"
-            class="plan-option selected w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
-                <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                  <i class="fa-regular fa-calendar text-blue-500"></i>
-                  12 شهر
-                </span>
-                <span class="inline-block w-fit text-[11px] font-bold bg-blue-100 text-blue-700 px-2 py-0.5 rounded-md">أفضل توفير</span>
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-blue-700">465 درهم</span>
-          </button>
-        </div>
-
-        <!-- زر الطلب عبر واتساب لـ VIP1 -->
-        <a
-          id="btn-vip1"
-          href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20VIP1%20(%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20465%20%D8%AF%D8%B1%D9%87%D9%85)"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="اطلب عرض VIP1 عبر واتساب"
-          class="w-full flex items-center justify-center gap-2.5 bg-[#25d366] hover:bg-[#1ebe5d] active:scale-[0.98] text-white font-extrabold text-base sm:text-lg py-4 px-5 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all duration-200"
-        >
-          <i class="fa-brands fa-whatsapp text-2xl"></i>
-          <span id="label-vip1">اطلب VIP1 (12 شهر) عبر واتساب</span>
-        </a>
-      </article>
-
-      <!-- بطاقة عرض VIP2 -->
-      <article class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 flex flex-col overflow-hidden hover:border-amber-300 transition-all duration-300">
-        <!-- الشريط العلوي للبطاقة -->
-        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-l from-amber-500 to-yellow-400"></div>
-
-        <!-- رأس البطاقة -->
-        <div class="text-center pb-5 mb-6 border-b border-dashed border-slate-200">
-          <div class="inline-flex items-center gap-2 bg-amber-50 text-amber-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
-            <i class="fa-solid fa-gem text-amber-500"></i>
-            <span>باقة مميزة</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 flex items-center justify-center gap-2.5">
-            <i class="fa-solid fa-star text-amber-500 text-2xl"></i>
-            <span>عرض VIP2</span>
-          </h2>
-          <p class="text-sm text-slate-500 mt-1">اختر المدة المناسبة لاشتراكك</p>
-        </div>
-
-        <!-- قائمة الأسعار التفاعلية لـ VIP2 -->
-        <div class="flex-1 flex flex-col gap-3 mb-7 justify-center" role="radiogroup" aria-label="مدد اشتراك VIP2">
-          <!-- شهر واحد -->
-          <button
-            type="button"
-            onclick="selectPlan('vip2', 'شهر واحد', '85 درهم', this)"
-            class="plan-option plan-option-vip2 w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                <i class="fa-regular fa-calendar text-slate-400"></i>
-                شهر واحد
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-slate-900">85 درهم</span>
-          </button>
-
-          <!-- 3 أشهر -->
-          <button
-            type="button"
-            onclick="selectPlan('vip2', '3 أشهر', '185 درهم', this)"
-            class="plan-option plan-option-vip2 w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                <i class="fa-regular fa-calendar text-slate-400"></i>
-                3 أشهر
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-slate-900">185 درهم</span>
-          </button>
-
-          <!-- 12 شهر (محدد افتراضياً) -->
-          <button
-            type="button"
-            onclick="selectPlan('vip2', '12 شهر', '520 درهم', this)"
-            class="plan-option plan-option-vip2 selected w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
-                <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                  <i class="fa-regular fa-calendar text-amber-500"></i>
-                  12 شهر
-                </span>
-                <span class="inline-block w-fit text-[11px] font-bold bg-amber-100 text-amber-800 px-2 py-0.5 rounded-md">اشتراك سنوي</span>
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-amber-700">520 درهم</span>
-          </button>
-        </div>
-
-        <!-- زر الطلب عبر واتساب لـ VIP2 -->
-        <a
-          id="btn-vip2"
-          href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20VIP2%20(%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20520%20%D8%AF%D8%B1%D9%87%D9%85)"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="اطلب عرض VIP2 عبر واتساب"
-          class="w-full flex items-center justify-center gap-2.5 bg-[#25d366] hover:bg-[#1ebe5d] active:scale-[0.98] text-white font-extrabold text-base sm:text-lg py-4 px-5 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all duration-200"
-        >
-          <i class="fa-brands fa-whatsapp text-2xl"></i>
-          <span id="label-vip2">اطلب VIP2 (12 شهر) عبر واتساب</span>
-        </a>
-      </article>
-
-      <!-- بطاقة عرض FOREVER -->
-      <article class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 flex flex-col overflow-hidden hover:border-emerald-300 transition-all duration-300">
-        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-l from-emerald-500 to-emerald-400"></div>
-        <div class="text-center pb-5 mb-6 border-b border-dashed border-slate-200">
-          <div class="inline-flex items-center gap-2 bg-emerald-50 text-emerald-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
-            <i class="fa-solid fa-bolt text-amber-500"></i>
-            <span>جديد</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 flex items-center justify-center gap-2.5">
-            <i class="fa-solid fa-infinity text-emerald-500 text-2xl"></i>
-            <span>عرض FOREVER</span>
-          </h2>
-          <p class="text-sm text-slate-500 mt-1">اختر المدة المناسبة لاشتراكك</p>
-        </div>
-        <div class="flex-1 flex flex-col gap-3 mb-7 justify-center" role="radiogroup" aria-label="مدد اشتراك FOREVER">
-          <button
-            type="button"
-            onclick="selectPlan('forever', '12 شهر', '175 درهم', this)"
-            class="plan-option selected w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
-                <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                  <i class="fa-regular fa-calendar text-emerald-500"></i>
-                  12 شهر
-                </span>
-                <span class="inline-block w-fit text-[11px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-md">اشتراك سنوي</span>
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-emerald-700">175 درهم</span>
-          </button>
-        </div>
-        <a
-          id="btn-forever"
-          href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20FOREVER%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20175%20%D8%AF%D8%B1%D9%87%D9%85%29"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="اطلب عرض FOREVER عبر واتساب"
-          class="w-full flex items-center justify-center gap-2.5 bg-[#25d366] hover:bg-[#1ebe5d] active:scale-[0.98] text-white font-extrabold text-base sm:text-lg py-4 px-5 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all duration-200"
-        >
-          <i class="fa-brands fa-whatsapp text-2xl"></i>
-          <span id="label-forever">اطلب FOREVER (12 شهر) عبر واتساب</span>
-        </a>
-      </article>
-
-      <!-- بطاقة عرض FUNCAM -->
-      <article class="relative bg-white border border-slate-200 rounded-3xl p-6 sm:p-8 shadow-xl shadow-slate-900/5 flex flex-col overflow-hidden hover:border-violet-300 transition-all duration-300">
-        <div class="absolute top-0 inset-x-0 h-1.5 bg-gradient-to-l from-violet-500 to-violet-400"></div>
-        <div class="text-center pb-5 mb-6 border-b border-dashed border-slate-200">
-          <div class="inline-flex items-center gap-2 bg-violet-50 text-violet-700 text-xs font-extrabold px-3 py-1 rounded-full mb-3">
-            <i class="fa-solid fa-bolt text-amber-500"></i>
-            <span>جديد</span>
-          </div>
-          <h2 class="text-2xl sm:text-3xl font-black text-slate-900 flex items-center justify-center gap-2.5">
-            <i class="fa-solid fa-satellite-dish text-violet-500 text-2xl"></i>
-            <span>عرض FUNCAM</span>
-          </h2>
-          <p class="text-sm text-slate-500 mt-1">اختر المدة المناسبة لاشتراكك</p>
-        </div>
-        <div class="flex-1 flex flex-col gap-3 mb-7 justify-center" role="radiogroup" aria-label="مدد اشتراك FUNCAM">
-          <button
-            type="button"
-            onclick="selectPlan('funcam', '12 شهر', '105 درهم', this)"
-            class="plan-option selected w-full flex items-center justify-between p-4 rounded-2xl bg-slate-50 hover:bg-slate-100/80 border-2 border-transparent text-right cursor-pointer"
-          >
-            <span class="flex items-center gap-3">
-              <span class="radio-circle w-5 h-5 rounded-full border-2 border-slate-300 flex items-center justify-center shrink-0 transition-colors"></span>
-              <span class="flex flex-col sm:flex-row sm:items-center gap-1 sm:gap-2">
-                <span class="flex items-center gap-2 text-slate-700 font-bold text-base">
-                  <i class="fa-regular fa-calendar text-violet-500"></i>
-                  12 شهر
-                </span>
-                <span class="inline-block w-fit text-[11px] font-bold bg-violet-100 text-violet-700 px-2 py-0.5 rounded-md">اشتراك سنوي</span>
-              </span>
-            </span>
-            <span class="text-lg sm:text-xl font-black text-violet-700">105 درهم</span>
-          </button>
-        </div>
-        <a
-          id="btn-funcam"
-          href="https://wa.me/212712250019?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A8%D8%BA%D9%8A%D8%AA%20%D9%86%D8%B4%D8%AA%D8%B1%D9%83%20%D9%81%D9%8A%20%D8%B9%D8%B1%D8%B6%20FUNCAM%20%28%D9%85%D8%AF%D8%A9%2012%20%D8%B4%D9%87%D8%B1%20-%20105%20%D8%AF%D8%B1%D9%87%D9%85%29"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="اطلب عرض FUNCAM عبر واتساب"
-          class="w-full flex items-center justify-center gap-2.5 bg-[#25d366] hover:bg-[#1ebe5d] active:scale-[0.98] text-white font-extrabold text-base sm:text-lg py-4 px-5 rounded-2xl shadow-lg shadow-emerald-500/25 transition-all duration-200"
-        >
-          <i class="fa-brands fa-whatsapp text-2xl"></i>
-          <span id="label-funcam">اطلب FUNCAM (12 شهر) عبر واتساب</span>
-        </a>
-      </article>
-
-    </section>
-
-    <!-- مميزات الخدمة السريعة -->
-    <section aria-label="مميزات فضاء السات" class="mt-12 grid grid-cols-1 sm:grid-cols-3 gap-4">
-      <div class="bg-white/90 border border-slate-200/80 rounded-2xl p-4 flex items-center gap-3.5 shadow-sm">
-        <div class="w-10 h-10 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-          <i class="fa-solid fa-bolt"></i>
-        </div>
-        <div>
-          <h3 class="font-bold text-slate-900 text-sm">تفعيل سريع</h3>
-          <p class="text-xs text-slate-500">يتم تفعيل اشتراكك فور تأكيد الطلب</p>
-        </div>
-      </div>
-
-      <div class="bg-white/90 border border-slate-200/80 rounded-2xl p-4 flex items-center gap-3.5 shadow-sm">
-        <div class="w-10 h-10 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-          <i class="fa-solid fa-shield-halved"></i>
-        </div>
-        <div>
-          <h3 class="font-bold text-slate-900 text-sm">جودة وثبات</h3>
-          <p class="text-xs text-slate-500">سيرفرات مستقرة طوال فترة الاشتراك</p>
-        </div>
-      </div>
-
-      <div class="bg-white/90 border border-slate-200/80 rounded-2xl p-4 flex items-center gap-3.5 shadow-sm">
-        <div class="w-10 h-10 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-          <i class="fa-solid fa-headset"></i>
-        </div>
-        <div>
-          <h3 class="font-bold text-slate-900 text-sm">دعم عبر واتساب</h3>
-          <p class="text-xs text-slate-500">مرافقة تقنية للإجابة على استفساراتكم</p>
-        </div>
-      </div>
-    </section>
-
-  </main>
-
-  <!-- تذييل الصفحة (Footer) -->
-  <footer class="mt-auto bg-slate-950 text-slate-400 py-6 px-4 text-center border-t border-slate-800 text-sm">
-    <p>© 2026 فضاء السات — جميع الحقوق محفوظة</p>
-  </footer>
-
-  <!-- سكريبت تحديث رابط واتساب تلقائياً عند اختيار المدة -->
-  <script>
-    const PHONE_NUMBER = '212712250019';
-
-    function selectPlan(offerKey, duration, price, element) {
-      // إزالة التحديد من باقي الخيارات داخل نفس البطاقة
-      const container = element.parentElement;
-      const options = container.querySelectorAll('.plan-option');
-      options.forEach(opt => opt.classList.remove('selected'));
-
-      // إضافة التحديد للخيار المضغوط
-      element.classList.add('selected');
-
-      // تحديث نص ورابط زر واتساب الخاص بالعرض
-      const offerNames = { vip1: 'VIP1', vip2: 'VIP2', forever: 'FOREVER', funcam: 'FUNCAM' };
-      const offerName = offerNames[offerKey] || offerKey.toUpperCase();
-      const btn = document.getElementById(`btn-${offerKey}`);
-      const label = document.getElementById(`label-${offerKey}`);
-
-      const message = `السلام عليكم، بغيت نشترك في عرض ${offerName} (مدة ${duration} - ${price})`;
-      btn.href = `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`;
-      label.textContent = `اطلب ${offerName} (${duration}) عبر واتساب`;
-    }
-  </script>
+<script>
+const PHONE_NUMBER = '212712250019';
+function selectPlan(offerKey, duration, price, element) {
+  const container = element.parentElement;
+  container.querySelectorAll('.plan-option').forEach(opt => opt.classList.remove('selected'));
+  element.classList.add('selected');
+  const offerNames = { vip1:'VIP1', vip2:'VIP2', forever:'FOREVER', funcam:'FUNCAM' };
+  const offerName = offerNames[offerKey] || offerKey.toUpperCase();
+  const btn = document.getElementById('btn-' + offerKey);
+  const label = document.getElementById('label-' + offerKey);
+  const message = `السلام عليكم، بغيت نشترك في عرض ${offerName} (مدة ${duration} - ${price})`;
+  btn.href = `https://wa.me/${PHONE_NUMBER}?text=${encodeURIComponent(message)}`;
+  label.textContent = `اشترك الآن (${duration})`;
+}
+</script>
 </body>
+</html>
